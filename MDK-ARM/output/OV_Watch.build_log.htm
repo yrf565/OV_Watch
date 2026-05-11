@@ -1,0 +1,82 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.27.1.0
+Copyright (C) 2019 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ddddd hhhhhh, ghghgh, LIC=X96CK-Z976F-BSZYX-H3U6N-LL227-J2CRG
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.21a
+Toolchain Path:  E:\keil\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 3 (build 300)
+Assembler:       Armasm.exe V5.06 update 3 (build 300)
+Linker/Locator:  ArmLink.exe V5.06 update 3 (build 300)
+Library Manager: ArmAr.exe V5.06 update 3 (build 300)
+Hex Converter:   FromElf.exe V5.06 update 3 (build 300)
+CPU DLL:         SARMCM3.DLL V5.21a
+Dialog DLL:      DCM.DLL V1.13.8.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V2.0.18.0
+Dialog DLL:      TCM.DLL V1.14.14.0
+ 
+<h2>Project:</h2>
+E:\AI\aduio\OV_Watch\MDK-ARM\OV_Watch.uvprojx
+Project File Date:  04/21/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 3 (build 300)', folder: 'E:\keil\ARM\ARMCC\Bin'
+Build target 'OV_Watch'
+compiling ui_AboutPage.c...
+compiling user_MessageSendTask.c...
+..\User\Tasks\Src\user_MessageSendTask.c(69): warning:  #186-D: pointless comparison of unsigned integer with zero
+  		&& TimeSetMessage.nowtime.Hours>=0 && TimeSetMessage.nowtime.Hours<=23
+..\User\Tasks\Src\user_MessageSendTask.c(70): warning:  #186-D: pointless comparison of unsigned integer with zero
+  		&& TimeSetMessage.nowtime.Minutes>=0 && TimeSetMessage.nowtime.Minutes<=59
+..\User\Tasks\Src\user_MessageSendTask.c(71): warning:  #186-D: pointless comparison of unsigned integer with zero
+  		&& TimeSetMessage.nowtime.Seconds>=0 && TimeSetMessage.nowtime.Seconds<=59)
+..\User\Tasks\Src\user_MessageSendTask.c(78): warning:  #940-D: missing return statement at end of non-void function "TimeFormat_Get"
+  }
+..\User\Tasks\Src\user_MessageSendTask.c(95): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  			if(!strcmp(HardInt_receive_str,"OV"))
+..\User\Tasks\Src\user_MessageSendTask.c(99): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  			else if(!strcmp(HardInt_receive_str,"OV+VERSION"))
+..\User\Tasks\Src\user_MessageSendTask.c(103): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  			else if(!strcmp(HardInt_receive_str,"OV+SEND"))
+..\User\Tasks\Src\user_MessageSendTask.c(122): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  			else if(strlen(HardInt_receive_str)==20)
+..\User\Tasks\Src\user_MessageSendTask.c(127): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  				if(ui_APPSy_EN && !strcmp(cmd,"OV+ST"))
+..\User\Tasks\Src\user_MessageSendTask.c: 9 warnings, 0 errors
+compiling user_HardwareInitTask.c...
+linking...
+Program Size: Code=200236 RO-data=196864 RW-data=2592 ZI-data=97872  
+FromELF: creating hex file...
+After Build - User command #1: fromelf.exe --bin -o "E:\AI\aduio\OV_Watch\MDK-ARM\output\OV_Watch.bin" "E:\AI\aduio\OV_Watch\MDK-ARM\output\OV_Watch.axf
+".\output\OV_Watch.axf" - 0 Error(s), 9 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.4.5.0.pack
+                ARM.CMSIS.4.5.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 4.3.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.11.0.pack
+                Keil.STM32F4xx_DFP.2.11.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_OV_Watch
+  E:\keil\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include
+  E:\keil\ARM\PACK\Keil\STM32F4xx_DFP\2.11.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:4.3.0
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

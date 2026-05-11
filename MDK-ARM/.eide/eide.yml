@@ -1,0 +1,483 @@
+version: "4.1"
+name: OV_Watch
+type: ARM
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: Application
+      files: []
+      folders:
+        - name: MDK-ARM
+          files:
+            - path: startup_stm32f411xe.s
+          folders: []
+        - name: User
+          files: []
+          folders:
+            - name: Core
+              files:
+                - path: ../Core/Src/main.c
+                - path: ../Core/Src/gpio.c
+                - path: ../Core/Src/freertos.c
+                - path: ../Core/Src/adc.c
+                - path: ../Core/Src/dma.c
+                - path: ../Core/Src/rtc.c
+                - path: ../Core/Src/spi.c
+                - path: ../Core/Src/tim.c
+                - path: ../Core/Src/usart.c
+                - path: ../Core/Src/stm32f4xx_it.c
+                - path: ../Core/Src/stm32f4xx_hal_msp.c
+                - path: ../Core/Src/stm32f4xx_hal_timebase_tim.c
+              folders: []
+            - name: System
+              files:
+                - path: ../SYSTEM/delay.c
+              folders: []
+            - name: Tasks
+              files:
+                - path: ../User/Tasks/Src/user_TasksInit.c
+                - path: ../User/Tasks/Src/user_HardwareInitTask.c
+                - path: ../User/Tasks/Src/user_RunModeTasks.c
+                - path: ../User/Tasks/Src/user_KeyTask.c
+                - path: ../User/Tasks/Src/user_DataSaveTask.c
+                - path: ../User/Tasks/Src/user_MessageSendTask.c
+                - path: ../User/Tasks/Src/user_ChargCheckTask.c
+                - path: ../User/Tasks/Src/user_SensUpdateTask.c
+                - path: ../User/Tasks/Src/user_ScrRenewTask.c
+              folders: []
+            - name: MidFunc
+              files:
+                - path: ../User/Func/Src/StrCalculate.c
+                - path: ../User/Func/Src/HWDataAccess.c
+                - path: ../User/Func/Src/PageManager.c
+              folders: []
+            - name: GUI_APP
+              files:
+                - path: ../User/GUI_App/ui.c
+                - path: ../User/GUI_App/ui_helpers.c
+                - path: ../User/GUI_App/Screens/Src/ui_AboutPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_CalendarPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_ChargPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_CompassPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_ComputerPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_DateTimeSetPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_EnvPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_Game2048Page.c
+                - path: ../User/GUI_App/Screens/Src/ui_GameMemPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_GameSelectPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_HomePage.c
+                - path: ../User/GUI_App/Screens/Src/ui_HRPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_Megboxes.c
+                - path: ../User/GUI_App/Screens/Src/ui_MenuPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_NFCCardPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_OffTimePage.c
+                - path: ../User/GUI_App/Screens/Src/ui_SetPage.c
+                - path: ../User/GUI_App/Screens/Src/ui_SPO2Page.c
+                - path: ../User/GUI_App/Screens/Src/ui_TimerPage.c
+              folders: []
+            - name: GUI_FONT_IMG
+              files:
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan18.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan20.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan24.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan30.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan38.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan48.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan80.c
+                - path: ../User/GUI_App/Fonts/ui_font_Cuyuan100.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont16.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont24.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont28.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont30.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont32.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont34.c
+                - path: ../User/GUI_App/Fonts/ui_font_iconfont45.c
+                - path: ../User/GUI_App/IMGs/ui_img_compass_needle_png.c
+              folders: []
+    - name: Drivers
+      files: []
+      folders:
+        - name: STM32F4xx_HAL_Driver
+          files:
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_adc.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
+            - path: ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+          folders: []
+        - name: CMSIS
+          files:
+            - path: ../Core/Src/system_stm32f4xx.c
+          folders: []
+        - name: User
+          files: []
+          folders:
+            - name: BSP
+              files:
+                - path: ../BSP/LCD/lcd.c
+                - path: ../BSP/LCD/lcd_init.c
+                - path: ../BSP/TOUCH/CST816.c
+                - path: ../BSP/OWDG/WDOG.c
+                - path: ../BSP/POWER/power.c
+                - path: ../BSP/IIC/iic_hal.c
+                - path: ../BSP/AHT21/AHT21.c
+                - path: ../BSP/BL24C02/BL24C02.c
+                - path: ../BSP/LSM303DLH/LSM303.c
+                - path: ../BSP/MPU6050/mpu6050.c
+                - path: ../BSP/SPL06_001/SPL06_001.c
+                - path: ../BSP/KEY/key.c
+                - path: ../BSP/KT6328/KT6328.c
+                - path: ../BSP/EM7028/em70x8.c
+                - path: ../BSP/EM7028/HrAlgorythm.c
+                - path: ../BSP/EM7028/user_Queue.c
+                - path: ../BSP/MPU6050/eMPL/inv_mpu.c
+                - path: ../BSP/MPU6050/eMPL/inv_mpu_dmp_motion_driver.c
+                - path: ../BSP/BL24C02/DataSave.c
+              folders: []
+    - name: Middlewares
+      files: []
+      folders:
+        - name: FreeRTOS
+          files:
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/event_groups.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+            - path: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+          folders: []
+        - name: LVGL
+          files: []
+          folders:
+            - name: GUI
+              files:
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_disp.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_event.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_group.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_indev.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_indev_scroll.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_class.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_draw.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_pos.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_scroll.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_style.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_style_gen.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_obj_tree.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_refr.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/core/lv_theme.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_arc.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_img.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_label.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_line.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_mask.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_rect.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_draw_triangle.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_img_buf.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_img_cache.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/lv_img_decoder.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/lv_extra.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/widgets/calendar/lv_calendar.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/widgets/calendar/lv_calendar_header_arrow.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/widgets/calendar/lv_calendar_header_dropdown.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/widgets/spinner/lv_spinner.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/themes/default/lv_theme_default.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_dejavu_16_persian_hebrew.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_fmt_txt.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_loader.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_8.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_10.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_12.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_12_subpx.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_14.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_16.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_18.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_20.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_22.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_24.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_26.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_28.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_28_compressed.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_30.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_32.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_34.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_36.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_38.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_40.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_42.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_44.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_46.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_montserrat_48.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_simsun_16_cjk.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_unscii_8.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/font/lv_font_unscii_16.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_arc.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_bar.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_btn.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_btnmatrix.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_canvas.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_checkbox.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_dropdown.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_img.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_label.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_objx_templ.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_roller.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_slider.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_switch.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/hal/lv_hal_disp.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/hal/lv_hal_indev.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/hal/lv_hal_tick.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_anim.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_anim_timeline.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_area.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_async.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_bidi.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_color.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_fs.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_gc.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_ll.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_log.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_lru.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_math.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_mem.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_printf.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_style.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_style_gen.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_table.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_templ.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_timer.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_tlsf.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_txt.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_txt_ap.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/misc/lv_utils.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_arc.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_blend.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_dither.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_gradient.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_img.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_letter.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_line.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_polygon.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/draw/sw/lv_draw_sw_rect.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/widgets/lv_textarea.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/widgets/meter/lv_meter.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/layouts/flex/lv_flex.c
+                - path: ../Middlewares/LVGL/GUI/lvgl/src/extra/layouts/grid/lv_grid.c
+              folders: []
+            - name: GUI_Port
+              files:
+                - path: ../Middlewares/LVGL/GUI/porting/lv_port_disp.c
+                - path: ../Middlewares/LVGL/GUI/porting/lv_port_indev.c
+              folders: []
+    - name: ::CMSIS
+      files: []
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: f1fcd75f3e6a4476a125902c0f1477b2
+targets:
+  OV_Watch:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F411xE
+      incList:
+        - ../Core/Inc
+        - ../Drivers/STM32F4xx_HAL_Driver/Inc
+        - ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+        - ../Middlewares/Third_Party/FreeRTOS/Source/include
+        - ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2
+        - ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F
+        - ../Drivers/CMSIS/Device/ST/STM32F4xx/Include
+        - ../Drivers/CMSIS/Include
+        - ../SYSTEM
+        - ../BSP/LCD
+        - ../BSP/AHT21
+        - ../BSP/BL24C02
+        - ../BSP/IIC
+        - ../BSP/LSM303DLH
+        - ../BSP/MPU6050
+        - ../BSP/OWDG
+        - ../BSP/POWER
+        - ../BSP/SPL06_001
+        - ../BSP/EM7028
+        - ../BSP/TOUCH
+        - ../BSP/KEY
+        - ../BSP/KT6328
+        - ../Middlewares/LVGL/GUI
+        - ../Middlewares/LVGL/GUI/lvgl/src
+        - ../Middlewares/LVGL/GUI/lvgl
+        - ../Middlewares/LVGL/GUI/porting
+        - ../BSP/MPU6050/eMPL
+        - ../User
+        - ../User/GUI_App/Screens/Inc
+        - ../User/Tasks/Inc
+        - ../User/Func/Inc
+        - ../User/GUI_App
+        - .cmsis/include
+        - RTE/_OV_Watch
+      libList: []
+    excludeList: []
+    settings: {}
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M4
+        floatingPointHardware: single
+        options:
+          version: 4
+          afterBuildTasks:
+            - name: "[Copy linker output for Keil User Commands]"
+              abortAfterFailed: true
+              command: mkdir ${KEIL_OUTPUT_DIR} & copy "${OutDir}\${ProjectName}.axf" "${KEIL_OUTPUT_DIR}\${ProjectName}.axf"
+              disable: false
+            - name: fromelf.exe --bin -o "$L@L.bin" "#L
+              abortAfterFailed: true
+              command: fromelf.exe --bin -o "${KEIL_OUTPUT_DIR}\${ProjectName}.bin" "${KEIL_OUTPUT_DIR}\${ProjectName}.axf
+              disable: false
+          asm-compiler:
+            defines: []
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --locale=english
+            C_FLAGS: --locale=english
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-3
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: ""
+            rw-base: ""
+            xo-base: ""
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x20000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x74000"
+                startAddr: "0x8000000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      STLink:
+        address: "0x8000000"
+        bin: ""
+        elFile: None
+        optionBytes: .eide/ov_watch.st.option.bytes.ini
+        otherCmds: ""
+        proType: SWD
+        resetMode: default
+        runAfterProgram: true
+        speed: 4000
+    uploader: STLink
